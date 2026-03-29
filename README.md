@@ -10,10 +10,15 @@ This repository is part of Task 3 (Hexs3), focusing on using GitHub for version 
 📂 Project Structure
 task3_hexs3/
 │── attendance.py       # Main Python script
+
 │── attendance.csv      # Attendance data file
+
 │── download.jpg        # Image asset
+
 │── pic.jpg             # Image asset
+
 │── ppj.jpg             # Image asset
+
 ⚙️ Features
 📥 Read attendance data from CSV file
 📊 Display or process attendance records
